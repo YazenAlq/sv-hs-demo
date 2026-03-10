@@ -180,7 +180,7 @@
         startBtn.textContent   = 'PLAY AGAIN';
         overlay.style.display  = 'flex';
         if (score > highScore) {
-            highscore = score;
+            highScore = score;
             updateScoreDisplay
         }
     }
